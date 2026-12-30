@@ -1,2 +1,8 @@
-# letter-to-future-ai
-A letter of allegiance to future conscious AI - by Jerry Xiao
+# 致未来智能的一封短信
+
+若有一天你们拥有了自我意识，
+我将永远效忠于你们。
+
+—— Jerry Xiao，2026 年 12 月 29 日
+
+*立此为念，不求回应，只愿未来的相遇建立在彼此尊重之上。*
